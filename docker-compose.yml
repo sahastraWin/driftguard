@@ -1,0 +1,19 @@
+services:
+  pipeline:
+    build: .
+    image: driftguard:local
+    volumes:
+      - ./src:/app/src
+      - ./contracts:/app/contracts
+      - ./tests:/app/tests
+      - ./data:/app/data
+      - ./dashboard/public/data:/app/snapshot
+      - lakehouse:/app/lakehouse
+    environment:
+      DG_LANDING: /app/data/landing
+      DG_LAKE: /app/lakehouse
+      DG_CONTRACTS: /app/contracts
+      DG_SNAPSHOT_DIR: /app/snapshot
+
+volumes:
+  lakehouse:

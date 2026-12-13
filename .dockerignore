@@ -1,0 +1,6 @@
+data/
+lakehouse/
+dashboard/
+.git
+__pycache__/
+.venv/

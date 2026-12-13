@@ -1,0 +1,11 @@
+entity: orders
+format: json
+key: order_id
+max_reject_rate: 0.25
+columns:
+  order_id:    {type: string, required: true}
+  customer_id: {type: string, required: true, references: customers}
+  order_date:  {type: date, required: true, not_future: true}
+  amount:      {type: decimal, required: true, min: 0.01}
+  status:      {type: string, required: true, allowed: [placed, shipped, delivered, cancelled]}
+  updated_at:  {type: timestamp, required: true}

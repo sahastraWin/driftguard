@@ -1,0 +1,12 @@
+# Data contract: what a CRM customer record must look like.
+entity: customers
+format: csv
+key: customer_id
+max_reject_rate: 0.25   # hold publishing if more than 25% of the latest delivery is bad
+columns:
+  customer_id: {type: string, required: true}
+  name:        {type: string, required: true}
+  email:       {type: string, required: true, pattern: '^[^@\s]+@[^@\s]+\.[^@\s]+$'}
+  city:        {type: string, required: true}
+  segment:     {type: string, required: true, allowed: [retail, smb, enterprise]}
+  updated_at:  {type: timestamp, required: true}

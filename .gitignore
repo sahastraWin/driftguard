@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+lakehouse/
+node_modules/
+dashboard/.next/
+dashboard/out/
+.env
+.env.*
+.databricks/
+.vercel
+*.tsbuildinfo

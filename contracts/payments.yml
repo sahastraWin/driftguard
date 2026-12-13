@@ -1,0 +1,11 @@
+entity: payments
+format: csv
+key: payment_id
+max_reject_rate: 0.25
+columns:
+  payment_id:   {type: string, required: true}
+  order_id:     {type: string, required: true, references: orders}
+  paid_amount:  {type: decimal, required: true, min: 0.01}
+  payment_date: {type: date, required: true, not_future: true}
+  method:       {type: string, required: true, allowed: [upi, card, netbanking, cash]}
+  updated_at:   {type: timestamp, required: true}
