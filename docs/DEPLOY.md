@@ -30,8 +30,7 @@ Free tiers change. Check each service's current terms before you sign up.
 The site is static and reads `dashboard/public/data/*.json`. To update it: run the pipeline, commit those two files, push.
 
 ## C. Databricks Free Edition
-> This part has been written but **not yet run against a real workspace**. Expect to fix a detail or two,
-> and do not claim it on your resume until the job has succeeded.
+> This part is **not yet tested against a real workspace**. Expect to adjust a detail or two.
 
 1. Sign up at https://www.databricks.com/learn/free-edition (no card).
 2. Install the CLI, then open a new terminal:

@@ -1,9 +1,9 @@
 # Setup and usage
 
-All commands are PowerShell, run from `D:\data-engineer` unless stated.
+All commands are PowerShell, run from the project folder unless stated.
 
 ## 1. What you need
-Already on your PC: Docker Desktop, Git, Node.js, Python, VS Code. **You do not need to install Java, Spark or Hadoop**:
+Docker Desktop, Git and Node.js. **You do not need to install Java, Spark or Hadoop**:
 they run inside the Docker image. The Databricks CLI is only needed for deployment (see DEPLOY.md).
 
 ## 2. First run

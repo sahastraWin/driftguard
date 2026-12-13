@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-12-13T12:00:04+00:00",
+  "as_of": "2026-10-30",
+  "totals": {
+    "revenue": 3781670.38,
+    "orders": 2081,
+    "outstanding": 920068.38,
+    "customers": 431,
+    "high_risk_customers": 41
+  },
+  "daily_revenue": [
+    {
+      "order_date": "2026-10-01",
+      "revenue": 107221.67,
+      "orders": 63,
+      "outstanding": 29509.03
+    },
+    {
+      "order_date": "2026-10-02",
+      "revenue": 121584.94,
+      "orders": 55,
+      "outstanding": 26806.62
+    },
+    {
+      "order_date": "2026-10-03",
+      "revenue": 139892.12,
+      "orders": 78,
+      "outstanding": 30517.76
+    },
+    {
+      "order_date": "2026-10-04",
+      "revenue": 162011.7,
+      "orders": 76,
+      "outstanding": 34242.94
+    },
+    {
+      "order_date": "2026-10-05",
+      "revenue": 89362.68,
+      "orders": 58,
+      "outstanding": 25586.88
+    },
+    {
+      "order_date": "2026-10-06",
+      "revenue": 113852.09,
+      "orders": 63,
+      "outstanding": 32612.72
+    },
+    {
+      "order_date": "2026-10-07",
+      "revenue": 93699.11,
+      "orders": 56,
+      "outstanding": 18112.85
+    },
+    {
+      "order_date": "2026-10-08",
+      "revenue": 83374.56,
+      "orders": 55,
+      "outstanding": 24543.29
+    },
+    {
+      "order_date": "2026-10-09",
+      "revenue": 111479.63,
+      "orders": 59,
+      "outstanding": 33052.98
+    },
+    {
+      "order_date": "2026-10-10",
+      "revenue": 168261.18,
+      "orders": 93,
+      "outstanding": 45443.53
+    },
+    {
+      "order_date": "2026-10-11",
+      "revenue": 140356.79,
+      "orders": 85,
+      "outstanding": 31620.08
+    },
+    {
+      "order_date": "2026-10-12",
+      "revenue": 107027.09,
+      "orders": 60,
+      "outstanding": 26922.02
+    },
+    {
+      "order_date": "2026-10-13",
+      "revenue": 108840.66,
+      "orders": 60,
+      "outstanding": 25131.15
+    },
+    {
+      "order_date": "2026-10-14",
+      "revenue": 101769.91,
+      "orders": 60,
+      "outstanding": 22456.81
+    },
+    {
+      "order_date": "2026-10-15",
+      "revenue": 111095.23,
+      "orders": 67,
+      "outstanding": 22515.22
+    },
+    {
+      "order_date": "2026-10-16",
+      "revenue": 122725.25,
+      "orders": 56,
+      "outstanding": 31944.16
+    },
+    {
+      "order_date": "2026-10-17",
+      "revenue": 147526.73,
+      "orders": 92,
+      "outstanding": 41726.58
+    },
+    {
+      "order_date": "2026-10-18",
+      "revenue": 156333.29,
+      "orders": 83,
+      "outstanding": 35647.47
+    },
+    {
+      "order_date": "2026-10-19",
+      "revenue": 101573.9,
+      "orders": 61,
+      "outstanding": 33158.39
+    },
+    {
+      "order_date": "2026-10-20",
+      "revenue": 125639.0,
+      "orders": 68,
+      "outstanding": 34072.75
+    },
+    {
+      "order_date": "2026-10-21",
+      "revenue": 128688.34,
+      "orders": 69,
+      "outstanding": 39402.67
+    },
+    {
+      "order_date": "2026-10-22",
+      "revenue": 133008.95,
+      "orders": 61,
+      "outstanding": 27629.16
+    },
+    {
+      "order_date": "2026-10-23",
+      "revenue": 100824.61,
+      "orders": 68,
+      "outstanding": 28275.55
+    },
+    {
+      "order_date": "2026-10-24",
+      "revenue": 169109.79,
+      "orders": 89,
+      "outstanding": 35656.76
+    },
+    {
+      "order_date": "2026-10-25",
+      "revenue": 217538.56,
+      "orders": 89,
+      "outstanding": 44356.53
+    },
+    {
+      "order_date": "2026-10-26",
+      "revenue": 118470.49,
+      "orders": 75,
+      "outstanding": 22214.61
+    },
+    {
+      "order_date": "2026-10-27",
+      "revenue": 139201.71,
+      "orders": 74,
+      "outstanding": 32683.98
+    },
+    {
+      "order_date": "2026-10-28",
+      "revenue": 119203.41,
+      "orders": 70,
+      "outstanding": 31040.53
+    },
+    {
+      "order_date": "2026-10-29",
+      "revenue": 132618.79,
+      "orders": 70,
+      "outstanding": 32000.63
+    },
+    {
+      "order_date": "2026-10-30",
+      "revenue": 109378.2,
+      "orders": 68,
+      "outstanding": 21184.73
+    }
+  ],
+  "by_city": [
+    {
+      "city": "Indore",
+      "revenue": 637628.01
+    },
+    {
+      "city": "Bengaluru",
+      "revenue": 612070.12
+    },
+    {
+      "city": "Hyderabad",
+      "revenue": 585545.6
+    },
+    {
+      "city": "Bhopal",
+      "revenue": 550683.02
+    },
+    {
+      "city": "Mumbai",
+      "revenue": 511397.22
+    },
+    {
+      "city": "Pune",
+      "revenue": 501756.7
+    },
+    {
+      "city": "Delhi",
+      "revenue": 382589.71
+    }
+  ],
+  "by_segment": [
+    {
+      "segment": "retail",
+      "revenue": 2227852.0
+    },
+    {
+      "segment": "smb",
+      "revenue": 1258105.13
+    },
+    {
+      "segment": "enterprise",
+      "revenue": 295713.25
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": "C00081",
+      "name": "Aarav Sharma",
+      "city": "Hyderabad",
+      "segment": "retail",
+      "orders": 10,
+      "lifetime_value": 36107.78,
+      "outstanding": 16915.95,
+      "last_order_date": "2026-10-30",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00168",
+      "name": "Anaya Patel",
+      "city": "Indore",
+      "segment": "retail",
+      "orders": 12,
+      "lifetime_value": 31880.89,
+      "outstanding": 2425.26,
+      "last_order_date": "2026-10-30",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00349",
+      "name": "Aarav Iyer",
+      "city": "Pune",
+      "segment": "retail",
+      "orders": 2,
+      "lifetime_value": 30365.57,
+      "outstanding": 4925.3,
+      "last_order_date": "2026-10-27",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00162",
+      "name": "Arjun Singh",
+      "city": "Bengaluru",
+      "segment": "smb",
+      "orders": 12,
+      "lifetime_value": 29653.13,
+      "outstanding": 2622.72,
+      "last_order_date": "2026-10-30",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00087",
+      "name": "Meera Das",
+      "city": "Hyderabad",
+      "segment": "retail",
+      "orders": 12,
+      "lifetime_value": 28114.86,
+      "outstanding": 3183.85,
+      "last_order_date": "2026-10-29",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00102",
+      "name": "Sara Khan",
+      "city": "Hyderabad",
+      "segment": "smb",
+      "orders": 9,
+      "lifetime_value": 27934.11,
+      "outstanding": 8280.11,
+      "last_order_date": "2026-10-28",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00001",
+      "name": "Isha Verma",
+      "city": "Bengaluru",
+      "segment": "retail",
+      "orders": 12,
+      "lifetime_value": 27692.76,
+      "outstanding": 12344.41,
+      "last_order_date": "2026-10-17",
+      "churn_risk": "medium"
+    },
+    {
+      "customer_id": "C00231",
+      "name": "Aarav Sharma",
+      "city": "Bhopal",
+      "segment": "smb",
+      "orders": 9,
+      "lifetime_value": 27012.34,
+      "outstanding": 1237.88,
+      "last_order_date": "2026-10-27",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00254",
+      "name": "Vivaan Khan",
+      "city": "Bhopal",
+      "segment": "retail",
+      "orders": 6,
+      "lifetime_value": 26374.78,
+      "outstanding": 6339.55,
+      "last_order_date": "2026-10-26",
+      "churn_risk": "low"
+    },
+    {
+      "customer_id": "C00011",
+      "name": "Kabir Das",
+      "city": "Indore",
+      "segment": "retail",
+      "orders": 13,
+      "lifetime_value": 26103.98,
+      "outstanding": 4048.28,
+      "last_order_date": "2026-10-23",
+      "churn_risk": "low"
+    }
+  ]
+}

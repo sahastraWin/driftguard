@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-13T12:00:05+00:00",
+  "status": "published",
+  "problems": [],
+  "quality": {
+    "customers": {
+      "received": 695,
+      "rejected": 60,
+      "valid": 586,
+      "duplicates": 49,
+      "latest_delivery": "2026-10-30",
+      "latest_reject_rate": 0.1176,
+      "reasons": {
+        "bad_format:email": 30,
+        "missing:city": 30
+      }
+    },
+    "orders": {
+      "received": 2885,
+      "rejected": 181,
+      "valid": 2239,
+      "duplicates": 465,
+      "latest_delivery": "2026-10-30",
+      "latest_reject_rate": 0.0769,
+      "reasons": {
+        "missing:customer_id": 60,
+        "unknown_ref:customer_id": 31,
+        "corrupt_record": 30,
+        "below_min:amount": 30,
+        "future_date:order_date": 30,
+        "missing:order_id": 30,
+        "bad_type:amount": 30,
+        "missing:amount": 30,
+        "missing:order_date": 30,
+        "missing:status": 30,
+        "missing:updated_at": 30
+      }
+    },
+    "payments": {
+      "received": 1730,
+      "rejected": 31,
+      "valid": 1669,
+      "duplicates": 30,
+      "latest_delivery": "2026-10-30",
+      "latest_reject_rate": 0.0377,
+      "reasons": {
+        "unknown_ref:order_id": 31
+      }
+    }
+  },
+  "drift": [],
+  "runs": [
+    {
+      "run_id": "927e63f4",
+      "finished_at": "2026-12-13T12:00:04+00:00",
+      "status": "published",
+      "new_files": 90,
+      "rejected": 272,
+      "valid": 4494
+    }
+  ]
+}
